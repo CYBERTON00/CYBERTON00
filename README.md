@@ -1,74 +1,87 @@
-<!-- CYBERTON00 | GitHub Profile README -->
+<!-- CYBERTON00 | Animated GitHub Profile -->
 
 <div align="center">
 
-# CYBERTON
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,45:123C69,100:7B2FF7&height=210&section=header&text=CYBERTON&fontSize=58&fontColor=EAF2FF&fontAlignY=38&animation=twinkling&desc=CYBERSECURITY%20%7C%20AI%20ENGINEERING%20%7C%20BUILDER&descAlignY=60&descSize=15" alt="Animated CYBERTON header" />
 
-### Cybersecurity • AI Engineering • Automation • Software Building
+<a href="https://github.com/CYBERTON00">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=700&lines=Building+useful+things+with+code;Cybersecurity+%7C+AI+%7C+Automation;Explore.+Build.+Test.+Improve." alt="Animated typing introduction" />
+</a>
 
-*Learning by building. Improving through experimentation. Documenting the process.*
+<br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-CYBERTON00-181717?style=for-the-badge&logo=github)](https://github.com/CYBERTON00)
-[![Portfolio](https://img.shields.io/badge/Portfolio-cyberton.in-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white)](https://cyberton.in)
+<a href="https://github.com/CYBERTON00"><img src="https://img.shields.io/badge/GitHub-CYBERTON00-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://cyberton.in"><img src="https://img.shields.io/badge/Portfolio-cyberton.in-123C69?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio"/></a>
+<a href="https://x.com/CYBERTON00"><img src="https://img.shields.io/badge/Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
 
 </div>
 
 ---
 
-## About
+## $ whoami
 
-I'm a self-driven developer and cybersecurity learner interested in understanding how software and digital systems work — and turning that understanding into useful tools.
+I'm a self-driven developer and cybersecurity learner interested in understanding how software and digital systems work — then turning that understanding into useful tools.
 
-My approach is practical: explore a problem, build a solution, test it, document what I learn, and iterate.
+I learn through practical implementation: investigate a problem, build a solution, test it, document the result, and iterate.
 
-- 🔐 **Cybersecurity:** web security, vulnerability analysis, and security tooling
-- 🤖 **AI & Engineering:** exploring AI systems, LLMs, and practical AI-powered applications
-- ⚙️ **Automation:** Python scripts, API integrations, and workflow automation
-- 🧩 **Software Building:** backend systems, developer tools, and real-world projects
+- 🔐 **Cybersecurity** — web security, vulnerability analysis, and security tooling
+- 🤖 **AI Engineering** — Generative AI, LLM concepts, and AI-powered applications
+- ⚙️ **Automation** — Python scripting, APIs, and workflow automation
+- 🧩 **Software Building** — backend systems, developer tools, and practical projects
 
-## Current Learning Focus
+## Current Focus
 
-| Area | Focus |
+| Domain | Exploring |
 |---|---|
-| Cybersecurity | Web security fundamentals, XSS, SQL injection concepts, reconnaissance, and safe testing |
-| Programming | Python, problem solving, scripting, and project architecture |
-| AI | Generative AI, LLM concepts, and AI application development |
-| Systems | Linux, networking, Git, REST APIs, and cloud fundamentals |
+| Security | Web security fundamentals, XSS, SQL injection concepts, reconnaissance, safe testing |
+| AI | LLMs, Generative AI, and AI application development |
+| Programming | Python, problem solving, scripting, project architecture |
+| Systems | Linux, networking, Git, REST APIs, cloud fundamentals |
 
-## Tech & Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,git,github,linux,bash,vscode,html,css,js&perline=9" alt="Technology icons" />
-</p>
-
-*This stack reflects tools and technologies I am learning and using; proficiency varies by topic.*
-
-## Selected Projects
-
-I use projects to turn concepts into working implementations. Repositories contain the source code, documentation, and development progress.
-
-- **StudyShield** — [View repository](https://github.com/CYBERTON00/StudyShield)
-- **CYBERTONOS Extension** — [View repository](https://github.com/CYBERTON00/CYBERTONOS-EXTENSION)
-- **Network Scanner (Python)** — [View repository](https://github.com/CYBERTON00/network-scanner-python)
-
-## How I Work
-
-1. Understand the problem and define the scope.
-2. Research the underlying concepts and tools.
-3. Build a small, testable implementation.
-4. Validate the result and improve it.
-5. Document decisions, limitations, and lessons learned.
-
-## GitHub Activity
+## Tech Stack
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=CYBERTON00&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CYBERTON00&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
-
-<img src="https://streak-stats.demolab.com?user=CYBERTON00&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
+<img src="https://skillicons.dev/icons?i=python,git,github,linux,bash,vscode,html,css,js&perline=9" alt="Technology stack icons"/>
 
 </div>
+
+<sub>Tools and technologies I am learning and using; proficiency varies by topic.</sub>
+
+## Featured Projects
+
+> Building projects to turn concepts into working implementations.
+
+<div align="center">
+
+<a href="https://github.com/CYBERTON00/StudyShield">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=CYBERTON00&repo=StudyShield&theme=tokyonight&hide_border=true" alt="StudyShield repository card"/>
+</a>
+<a href="https://github.com/CYBERTON00/CYBERTONOS-EXTENSION">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=CYBERTON00&repo=CYBERTONOS-EXTENSION&theme=tokyonight&hide_border=true" alt="CYBERTONOS Extension repository card"/>
+</a>
+<a href="https://github.com/CYBERTON00/network-scanner-python">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=CYBERTON00&repo=network-scanner-python&theme=tokyonight&hide_border=true" alt="Network Scanner repository card"/>
+</a>
+
+</div>
+
+## GitHub Analytics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=CYBERTON00&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&bg_color=00000000&title_color=58A6FF&icon_color=7B2FF7" alt="GitHub statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CYBERTON00&layout=compact&hide_border=true&theme=tokyonight&bg_color=00000000&title_color=58A6FF" alt="Most used languages"/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=CYBERTON00&theme=tokyonight&hide_border=true&background=00000000&ring=7B2FF7&fire=58A6FF&currStreakLabel=58A6FF" alt="Contribution streak"/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=CYBERTON00&bg_color=00000000&color=58A6FF&line=7B2FF7&point=FFFFFF&area=true&hide_border=true" alt="Contribution activity graph"/>
+
+</div>
+
+## How I Build
+
+<pre>Understand → Research → Build → Test → Improve → Document</pre>
 
 ## Connect
 
@@ -76,12 +89,10 @@ I use projects to turn concepts into working implementations. Repositories conta
 - 💻 GitHub: https://github.com/CYBERTON00
 - 𝕏 X: https://x.com/CYBERTON00
 
----
-
 <div align="center">
 
-**Build • Break • Understand • Improve**
+**BUILD • BREAK • UNDERSTAND • IMPROVE**
 
-<sub>Profile and projects evolve as I learn and build.</sub>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B2FF7,55:123C69,100:050816&height=110&section=footer&animation=twinkling" width="100%" alt="Animated footer"/>
 
 </div>

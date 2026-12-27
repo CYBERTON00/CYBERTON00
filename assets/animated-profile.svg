@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1580" viewBox="0 0 1000 1580">
+<defs>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#58A6FF"/><stop offset="1" stop-color="#B58CFF"/></linearGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <style>
+    .head{font:700 29px 'Fira Code',monospace;fill:url(#g);letter-spacing:3px;filter:url(#glow)}
+    .body{font:500 18px 'Fira Code',monospace;fill:#DCE8FF}
+    .muted{font:500 16px 'Fira Code',monospace;fill:#9DB6D8}
+    .accent{font:600 18px 'Fira Code',monospace;fill:#B58CFF}
+  </style>
+</defs>
+<g opacity=".25" fill="none" stroke="#3269A8"><path d="M0 110H1000M0 360H1000M0 650H1000M0 980H1000M0 1290H1000"/><circle cx="890" cy="160" r="90"/><circle cx="890" cy="160" r="125"/><circle cx="100" cy="1180" r="110"/></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;7 -5;-5 4;0 0" dur="6.1s" repeatCount="indefinite"/><text x="70" y="75" class="head">01 / WHOAMI</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;-6 4;5 -3;0 0" dur="7.3s" repeatCount="indefinite"/><text x="70" y="125" class="accent">SELF-DRIVEN DEVELOPER  /  CYBERSECURITY LEARNER</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;5 5;-4 -4;0 0" dur="5.4s" repeatCount="indefinite"/><text x="70" y="180" class="body">I explore how software and digital systems work,</text><text x="70" y="210" class="body">then turn that understanding into useful tools.</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;-5 -4;6 3;0 0" dur="8.2s" repeatCount="indefinite"/><text x="70" y="270" class="body">[01] Cybersecurity — web security, vulnerability analysis, tooling</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;6 -3;-4 5;0 0" dur="6.7s" repeatCount="indefinite"/><text x="70" y="310" class="body">[02] AI Engineering — Generative AI, LLM concepts, AI apps</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;-4 5;5 -4;0 0" dur="7.8s" repeatCount="indefinite"/><text x="70" y="350" class="body">[03] Automation — Python scripting, APIs, workflow automation</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;5 4;-6 -3;0 0" dur="5.9s" repeatCount="indefinite"/><text x="70" y="390" class="body">[04] Software — backend systems, developer tools, practical builds</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;-7 3;4 -5;0 0" dur="6.4s" repeatCount="indefinite"/><text x="70" y="475" class="head">02 / CURRENT FOCUS</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;5 -4;-5 4;0 0" dur="7.1s" repeatCount="indefinite"/><text x="70" y="530" class="accent">SECURITY</text><text x="270" y="530" class="body">Web security, XSS, SQLi concepts, safe testing</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;-5 4;6 -3;0 0" dur="5.8s" repeatCount="indefinite"/><text x="70" y="580" class="accent">AI</text><text x="270" y="580" class="body">LLMs, Generative AI, AI application development</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;6 3;-4 -5;0 0" dur="8.4s" repeatCount="indefinite"/><text x="70" y="630" class="accent">PROGRAMMING</text><text x="270" y="630" class="body">Python, problem solving, scripting, architecture</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;-4 -4;5 4;0 0" dur="6.2s" repeatCount="indefinite"/><text x="70" y="680" class="accent">SYSTEMS</text><text x="270" y="680" class="body">Linux, networking, Git, REST APIs, cloud basics</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;7 -4;-5 4;0 0" dur="7.6s" repeatCount="indefinite"/><text x="70" y="775" class="head">03 / BUILD PROCESS</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;-5 5;6 -4;0 0" dur="5.6s" repeatCount="indefinite"/><text x="70" y="835" class="accent">UNDERSTAND  →  RESEARCH  →  BUILD</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;5 -5;-6 4;0 0" dur="7.9s" repeatCount="indefinite"/><text x="70" y="875" class="accent">TEST  →  IMPROVE  →  DOCUMENT</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;-6 3;5 -4;0 0" dur="6.8s" repeatCount="indefinite"/><text x="70" y="970" class="head">04 / PROJECT PHILOSOPHY</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;6 4;-5 -3;0 0" dur="8.1s" repeatCount="indefinite"/><text x="70" y="1030" class="body">Build projects to turn concepts into working implementations.</text><text x="70" y="1070" class="muted">Explore deeply. Build carefully. Test responsibly. Share openly.</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;-5 -4;6 3;0 0" dur="6.3s" repeatCount="indefinite"/><text x="70" y="1160" class="head">05 / CONNECT</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;5 4;-6 -3;0 0" dur="7.4s" repeatCount="indefinite"/><text x="70" y="1220" class="body">Portfolio  :  cyberton.in</text><text x="70" y="1265" class="body">GitHub     :  github.com/CYBERTON00</text><text x="70" y="1310" class="body">X          :  x.com/CYBERTON00</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;-6 4;5 -4;0 0" dur="5.7s" repeatCount="indefinite"/><text x="70" y="1420" class="head">BUILD  •  BREAK  •  UNDERSTAND  •  IMPROVE</text></g>
+<text x="70" y="1500" class="muted">CYBERTON00  //  CONTINUOUSLY LEARNING & BUILDING</text>
+</svg>

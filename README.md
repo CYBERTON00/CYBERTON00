@@ -18,9 +18,19 @@
 
 ---
 
-## $ whoami
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2200&pause=700&color=58A6FF&center=true&vCenter=true&width=800&lines=%24+whoami" alt="Animated $ whoami heading"/>
+</div>
+
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&duration=2200&pause=700&color=7B2FF7&center=true&vCenter=true&width=800&lines=SELF-DRIVEN+DEVELOPER++%7C++CYBERSECURITY+LEARNER" alt="Animated SELF-DRIVEN DEVELOPER  |  CYBERSECURITY LEARNER heading"/>
+</div>
 
 I'm a self-driven developer and cybersecurity learner interested in understanding how software and digital systems work — then turning that understanding into useful tools.
+
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=17&duration=2200&pause=700&color=58A6FF&center=true&vCenter=true&width=800&lines=INVESTIGATE++%E2%86%92++BUILD++%E2%86%92++TEST++%E2%86%92++DOCUMENT++%E2%86%92++ITERATE" alt="Animated INVESTIGATE  →  BUILD  →  TEST  →  DOCUMENT  →  ITERATE heading"/>
+</div>
 
 I learn through practical implementation: investigate a problem, build a solution, test it, document the result, and iterate.
 
@@ -29,7 +39,9 @@ I learn through practical implementation: investigate a problem, build a solutio
 - ⚙️ **Automation** — Python scripting, APIs, and workflow automation
 - 🧩 **Software Building** — backend systems, developer tools, and practical projects
 
-## Current Focus
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2200&pause=700&color=58A6FF&center=true&vCenter=true&width=800&lines=CURRENT+FOCUS" alt="Animated CURRENT FOCUS heading"/>
+</div>
 
 | Domain | Exploring |
 |---|---|
@@ -38,7 +50,9 @@ I learn through practical implementation: investigate a problem, build a solutio
 | Programming | Python, problem solving, scripting, project architecture |
 | Systems | Linux, networking, Git, REST APIs, cloud fundamentals |
 
-## Tech Stack
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2200&pause=700&color=58A6FF&center=true&vCenter=true&width=800&lines=TECH+STACK" alt="Animated TECH STACK heading"/>
+</div>
 
 <div align="center">
 
@@ -48,7 +62,9 @@ I learn through practical implementation: investigate a problem, build a solutio
 
 <sub>Tools and technologies I am learning and using; proficiency varies by topic.</sub>
 
-## Featured Projects
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2200&pause=700&color=58A6FF&center=true&vCenter=true&width=800&lines=FEATURED+PROJECTS" alt="Animated FEATURED PROJECTS heading"/>
+</div>
 
 > Building projects to turn concepts into working implementations.
 
@@ -66,7 +82,9 @@ I learn through practical implementation: investigate a problem, build a solutio
 
 </div>
 
-## GitHub Analytics
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2200&pause=700&color=58A6FF&center=true&vCenter=true&width=800&lines=GITHUB+ANALYTICS" alt="Animated GITHUB ANALYTICS heading"/>
+</div>
 
 <div align="center">
 
@@ -79,11 +97,17 @@ I learn through practical implementation: investigate a problem, build a solutio
 
 </div>
 
-## How I Build
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2200&pause=700&color=58A6FF&center=true&vCenter=true&width=800&lines=HOW+I+BUILD" alt="Animated HOW I BUILD heading"/>
+</div>
 
-<pre>Understand → Research → Build → Test → Improve → Document</pre>
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=17&duration=2200&pause=700&color=7B2FF7&center=true&vCenter=true&width=800&lines=UNDERSTAND++%E2%86%92++RESEARCH++%E2%86%92++BUILD++%E2%86%92++TEST++%E2%86%92++IMPROVE++%E2%86%92++DOCUMENT" alt="Animated UNDERSTAND  →  RESEARCH  →  BUILD  →  TEST  →  IMPROVE  →  DOCUMENT heading"/>
+</div>
 
-## Connect
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2200&pause=700&color=58A6FF&center=true&vCenter=true&width=800&lines=CONNECT" alt="Animated CONNECT heading"/>
+</div>
 
 - 🌐 Portfolio: https://cyberton.in
 - 💻 GitHub: https://github.com/CYBERTON00
@@ -91,7 +115,9 @@ I learn through practical implementation: investigate a problem, build a solutio
 
 <div align="center">
 
-**BUILD • BREAK • UNDERSTAND • IMPROVE**
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=19&duration=2200&pause=700&color=58A6FF&center=true&vCenter=true&width=800&lines=BUILD++%E2%80%A2++BREAK++%E2%80%A2++UNDERSTAND++%E2%80%A2++IMPROVE" alt="Animated BUILD  •  BREAK  •  UNDERSTAND  •  IMPROVE heading"/>
+</div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B2FF7,55:123C69,100:050816&height=110&section=footer&animation=twinkling" width="100%" alt="Animated footer"/>
 
